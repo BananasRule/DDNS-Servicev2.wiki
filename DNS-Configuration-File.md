@@ -3,7 +3,7 @@ This page explains how to set up the DNS configuration file for the application
 
 # Configuration settings
 
-##System configuration 
+## System configuration 
 
 ### Variables
 Variables can be set in the config file so data does not need to be duplicated. This may be useful for API keys for multiple zones. They must be set only once and must be set before they can be used. 
