@@ -1,1 +1,1 @@
-Welcome to the PRIVATE-DDNS-Cloudflarev2 wiki!
+Welcome to the DDNS-Servicev2 wiki!
